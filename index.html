@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhanga Technical Center</title>
+    <link rel="icon" href="assets/image/logo2.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/feedback.js" defer></script>
+</head>
+<body>
+
+  
+    <header>
+        <div class="logo-section">
+            <img src="assets/image/logo2.jpeg" alt="Muhanga Technical Center Logo" width="50" height="50">
+            <h1>MUHANGA TECHNICAL CENTER</h1>
+        </div>
+    
+<button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="mainNav" class="main-nav">
+            <button class="close-menu" id="closeMenuBtn" aria-label="Close menu"><i class="fas fa-times"></i></button>
+            <ul>
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#ourservice"><i class="fas fa-briefcase"></i> Our Service</a></li>
+                <li><a href="#course"><i class="fas fa-graduation-cap"></i> Course</a></li>
+                <li><a href="#aboutus"><i class="fas fa-users"></i> About Us</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="#feedback"><i class="fas fa-comments"></i> Feedback</a></li>
+                  <li><a href="#menu"><i class="fas fa-bars"></i> Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Home / Hero Section -->
+<main id="home" class="hero-section">
+    <div class="hero-content">
+        <h1>Welcome To Our Website</h1>
+        <p>Empowering the future through technical excellence and quality education.</p>
+        <a href="#ourservice" class="btn-primary">
+            <i class="fas fa-arrow-right"></i> Explore More
+        </a>
+    </div>
+</main>
+
+<!-- SERVICE SECTION -->
+<section id="ourservice" class="section-padding service-section bg-light">
+    <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Comprehensive educational support focusing on practical skills and student success</p> 
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="icon-wrapper"><i class="fas fa-tools"></i></div>
+            <h3>Modern Workshops</h3>
+            <p>Gain hands-on experience in our fully equipped, state-of-the-art laboratories.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon-wrapper"><i class="fas fa-chalkboard-teacher"></i></div>
+            <h3>Expert Instructors</h3>
+            <p>Learn directly from certified professionals dedicated to building your skills and creativity.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon-wrapper"><i class="fas fa-handshake"></i></div>
+            <h3>Industrial Placement</h3>
+            <p>Benefit from strong partnerships offering internships, apprenticeships, and job opportunities.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon-wrapper"><i class="fas fa-seedling"></i></div>
+            <h3>Career Development</h3>
+            <p>Get guidance, entrepreneurship training, and join clubs to grow professionally.</p>
+        </div>
+
+    </div> 
+</section>
+<!-- COURSE SECTION -->
+<section id="course" class="section-padding course-section">
+     <div class="section-header">
+        <h2>Our Programs & Courses</h2>
+        <p>Discover our range of professional technical programs</p>
+    </div>
+    <div class="course-grid">
+
+        <div class="course-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>ICT & Multimedia <br><small>(Level 3 - 5)</small></h3>
+            <ul class="course-options">
+                <li><i class="fas fa-check-circle"></i> Software Development</li>
+                <li><i class="fas fa-check-circle"></i> Networking Technology</li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <i class="fas fa-building"></i>
+            <h3>Building Technology <br><small>(Level 3 - 5)</small></h3>
+            <p class="course-desc">Comprehensive B.D.C Professional Training</p>
+        </div>
+
+        <div class="course-card">
+            <i class="fas fa-calculator"></i>
+            <h3>Professional Accounting <br><small>(S4 - S6)</small></h3>
+            <p class="course-desc">Advanced Secondary Level Accounting</p>
+        </div>
+
+        <div class="course-card">
+            <i class="fas fa-utensils"></i>
+            <h3>Food & Beverage (FBO)</h3>
+            <ul class="course-options">
+                <li><i class="fas fa-check-circle"></i> Advanced (Level 3 - 5)</li>
+                <li><i class="fas fa-check-circle"></i> Short Course (Level 1)</li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <i class="fas fa-car"></i>
+            <h3>Automobile Technology</h3>
+            <ul class="course-options">
+                <li><i class="fas fa-check-circle"></i> Advanced (Level 3 - 5)</li>
+                <li><i class="fas fa-check-circle"></i> Short Course (Level 1)</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+<!-- ABOUT US SECTION -->
+        <section id="aboutus" class="about-section">
+    <div class="container">
+        <h1 class="section-title">About Us</h1>
+        <p class="section-description">
+            Muhanga Technical Center (MTC) provides quality technical education 
+            with practical skills in different trades like SOD, NIT, BDC, Accounting, AUT, and ICT Multimedia.
+        </p>
+
+        <div class="trades">
+
+            <!-- SOD -->
+            <div class="trade-card">
+                <img src="assets/image/sod 5.jpeg" alt="Software Development">
+                <div class="trade-content">
+                    <h2><i class="fas fa-code"></i> Software Development (SOD)</h2>
+                    <p>
+                        This trade focuses on programming, web development, mobile applications, and database systems.
+                        Students gain hands-on experience in building real-world software solutions and become skilled developers.
+                    </p>
+                </div>
+            </div>
+
+            <!-- NIT -->
+            <div class="trade-card">
+                <img src="assets/image/WhatsApp Image 2026-04-29 at 2.43.53 PM (2).jpeg" alt="Networking">
+                <div class="trade-content">
+                    <h2><i class="fas fa-network-wired"></i> Networking & Internet Technology (NIT)</h2>
+                    <p>
+                        Students learn how to design, install, and manage computer networks. The course also covers cybersecurity,
+                        troubleshooting, and internet technologies for modern communication systems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BDC -->
+            <div class="trade-card">
+                <img src="assets/image/bdcc 1.jpeg" alt="Building Construction">
+                <div class="trade-content">
+                    <h2><i class="fas fa-building"></i> Building & Construction (BDC)</h2>
+                    <p>
+                        This program equips learners with skills in construction, architectural drawing, and site management.
+                        Students are prepared for careers in construction and infrastructure development.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Accounting -->
+            <div class="trade-card">
+                <img src="assets/image/acc 2.jpeg" alt="Accounting">
+                <div class="trade-content">
+                    <h2><i class="fas fa-calculator"></i> Professional Accounting</h2>
+                    <p>
+                        This trade focuses on financial management, bookkeeping, auditing, and business accounting.
+                        Students learn how to manage finances and prepare financial reports for organizations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- AUT -->
+            <div class="trade-card">
+                <img src="assets/image/auto 3.jpeg" alt="Automobile Technology">
+                <div class="trade-content">
+                    <h2><i class="fas fa-car"></i> Automobile Technology (AUT)</h2>
+                    <p>
+                        Students gain practical skills in vehicle maintenance, repair, and diagnostics.
+                        The program covers engine systems, electrical systems, and modern automotive technologies.
+                    </p>
+                </div>
+            </div>
+
+            <!-- ICT & Multimedia -->
+            <div class="trade-card">
+                <img src="assets/image/student MTC.png" alt="ICT and Multimedia">
+                <div class="trade-content">
+                    <h2><i class="fas fa-laptop-code"></i> ICT & Multimedia</h2>
+                    <p>
+                        This course combines IT skills with creativity. Students learn graphic design, video editing,
+                        web design, and digital media production for careers in technology and creative industries.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-padding contact-section">
+    <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Get in touch with us for more information</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <p><i class="fas fa-map-marker-alt"></i> Muhanga District, Gahogo Village</p>
+            <p><i class="fas fa-phone"></i> +250 784990502 or +250 726120427</p>
+            <p><i class="fas fa-envelope"></i> muhatech20@yahoo.com</p>
+        </div>
+
+        <div class="contact-main">
+            <div class="contact-card" style="background: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <h3 style="color: #333; font-size: 1.6rem; margin-bottom: 20px;">Send a Message</h3>
+                <div id="form-alert" style="display: none; padding: 10px; margin-bottom: 15px; border-radius: 5px;"></div>
+                <form id="contact-form" style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                        <input type="text" id="name" required placeholder="Your Name" style="flex: 1; min-width: 200px; padding: 15px; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; outline: none;">
+                        <input type="email" id="email" required placeholder="Your Email" style="flex: 1; min-width: 200px; padding: 15px; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; outline: none;">
+                    </div>
+                    <input type="text" id="subject" required placeholder="Subject" style="padding: 15px; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; outline: none;">
+                    <textarea id="message" required placeholder="Your Message..." rows="4" style="padding: 15px; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; outline: none; resize: none;"></textarea>
+                    <button type="submit" id="submit-btn" style="background: #2c3e50; color: #fff; border: none; padding: 15px; font-size: 1.1rem; border-radius: 8px; cursor: pointer; transition: background 0.3s;" onmouseover="this.style.background='#d35400'" onmouseout="this.style.background='#2c3e50'">
+                        <i class="fas fa-paper-plane"></i> <span id="btn-text">Send Message</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="map-container" style="margin-top: 30px; min-height: 320px; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <iframe src="https://www.google.com/maps?q=Muhanga,Rwanda&output=embed" style="width:100%; height:100%; min-height:320px; border:0;"></iframe>
+            </div>
+        </div>
+
+        <div class="contact-extra" style="margin-top: 40px; display: grid; gap: 20px;">
+            <a id="downloadBabyeyiBtn" href="assets/babyeyi.pdf" download="babyeyi.pdf" class="download-btn">
+                <i class="fas fa-cloud-download-alt"></i> Download Document
+            </a>
+
+            <div>
+                <h3 style="margin-bottom: 15px; color: #2c3e50;">Partner Bank Payment Options</h3>
+                <div class="bank" style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
+                    <p><i class="fas fa-university"></i> <strong>Bank of Kigali</strong></p>
+                    <span>Account Name: MTC School</span><br>
+                    <span>Account Number: 000560066878938</span>
+                </div>
+                <div class="bank" style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.05); margin-top: 16px;">
+                    <p><i class="fas fa-university"></i> <strong>Equity Bank</strong></p>
+                    <span>Account Name: MTC School</span><br>
+                    <span>Account Number: 4073200078047</span>
+                </div>
+                <div class="bank" style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.05); margin-top: 16px;">
+                    <p><i class="fas fa-university"></i> <strong>BPR Bank Rwanda</strong></p>
+                    <span>Account Name: MTC School</span><br>
+                    <span>Account Number: 44138027131072</span>
+                </div>
+                <div class="bank" style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.05); margin-top: 16px;">
+                    <p><i class="fas fa-university"></i> <strong>I&M Bank Rwanda</strong></p>
+                    <span>Account Name: MTC School</span><br>
+                    <span>Account Number: 20104273001</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEEDBACK SECTION -->
+<section id="feedback" class="section-padding" style="background: linear-gradient(135deg, #f6f8fb 0%, #f1f5f9 100%);">
+    <div class="section-header">
+        <h2>Our School Feedback</h2>
+        <p>Hear from our students, parents, and industry partners about the MTC experience.</p>
+    </div>
+
+    <div id="feedbackGrid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+        <div style="background: #fff; padding: 40px 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); position: relative; transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)';">
+            <i class="fas fa-quote-right" style="position: absolute; top: 30px; right: 30px; font-size: 3rem; color: #f1f5f9; opacity: 0.8; z-index: 0;"></i>
+            <div style="display: flex; gap: 5px; color: #f1c40f; margin-bottom: 20px; font-size: 1.1rem; position: relative; z-index: 1;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p style="color: #555; font-size: 1.05rem; line-height: 1.7; font-style: italic; margin-bottom: 25px; position: relative; z-index: 1;">
+                "The ICT & Multimedia curriculum here is world-class. Within months, I was confidently developing applications. The trainers are extremely supportive and knowledgeable."
+            </p>
+            <div style="display: flex; align-items: center; gap: 15px; position: relative; z-index: 1;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: #3498db; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold;">I</div>
+                <div>
+                    <h5 style="color: #2c3e50; font-size: 1.1rem; margin: 0 0 5px 0;">SHEMA S.</h5>
+                    <span style="color: #7f8c8d; font-size: 0.9rem;">Software Development Student</span>
+                </div>
+            </div>
+        </div>
+        <div style="background: #fff; padding: 40px 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); position: relative; transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)';">
+            <i class="fas fa-quote-right" style="position: absolute; top: 30px; right: 30px; font-size: 3rem; color: #f1f5f9; opacity: 0.8; z-index: 0;"></i>
+            <div style="display: flex; gap: 5px; color: #f1c40f; margin-bottom: 20px; font-size: 1.1rem; position: relative; z-index: 1;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p style="color: #555; font-size: 1.05rem; line-height: 1.7; font-style: italic; margin-bottom: 25px; position: relative; z-index: 1;">
+                "Sending my child to MTC was the best decision. The Building Technology (B.D.C) department provides real hands-on experience on proper construction sites."
+            </p>
+            <div style="display: flex; align-items: center; gap: 15px; position: relative; z-index: 1;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: #580de1; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold;">S</div>
+                <div>
+                    <h5 style="color: #2c3e50; font-size: 1.1rem; margin: 0 0 5px 0;">PATRICK N.</h5>
+                    <span style="color: #7f8c8d; font-size: 0.9rem;">Building Construction Student</span>
+                </div>
+            </div>
+        </div>
+        <div style="background: #fff; padding: 40px 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); position: relative; transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)';">
+            <i class="fas fa-quote-right" style="position: absolute; top: 30px; right: 30px; font-size: 3rem; color: #f1f5f9; opacity: 0.8; z-index: 0;"></i>
+            <div style="display: flex; gap: 5px; color: #f1c40f; margin-bottom: 20px; font-size: 1.1rem; position: relative; z-index: 1;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p style="color: #555; font-size: 1.05rem; line-height: 1.7; font-style: italic; margin-bottom: 25px; position: relative; z-index: 1;">
+                "We always look to hire from MTC's Automobile and FBO departments. The graduates come fully prepared for the workplace with excellent discipline."
+            </p>
+            <div style="display: flex; align-items: center; gap: 15px; position: relative; z-index: 1;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: #13e459; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold;">H</div>
+                <div>
+                    <h5 style="color: #2c3e50; font-size: 1.1rem; margin: 0 0 5px 0;">ISHIMWE S.</h5>
+                    <span style="color: #7f8c8d; font-size: 0.9rem;">Automobile Student</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="feedback-form-wrapper" style="max-width: 900px; margin: 60px auto 0; background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+        <h3 style="margin-bottom: 20px; color: #2c3e50;">Share Your Feedback</h3>
+        <div id="feedback-alert" style="display:none; margin-bottom: 20px;"></div>
+        <form id="feedback-form" style="display: grid; gap: 15px;">
+            <input type="text" id="fb-name" placeholder="Your Name" style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; outline: none;">
+            <select id="fb-role" style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; outline: none;">
+                <option value="">Select Role</option>
+                <option value="Student">Student</option>
+                <option value="Teacher">Teacher</option>
+                <option value="Visitor">Visitor</option>
+            </select>
+            <textarea id="fb-message" placeholder="Your Feedback" rows="5" style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; outline: none;"></textarea>
+            <button type="submit" style="background: #2c3e50; color: #fff; padding: 15px; border: none; border-radius: 10px; font-weight: 600; cursor: pointer;">Submit Feedback</button>
+        </form>
+        <div id="feedback-list" style="margin-top: 25px;"></div>
+    </div>
+    
+</section>
+<!-- MENU SECTION -->
+<section id="menu" class="section-padding menu-section">
+    <div class="section-header">
+        <h2>Website Menu</h2>
+    </div>
+
+    <div class="menu-grid">
+
+        <a href="#home" class="menu-card">
+            <i class="fas fa-home"></i>
+            <h3>Home</h3>
+        </a>
+
+        <a href="#ourservice" class="menu-card">
+            <i class="fas fa-briefcase"></i>
+            <h3>Our Service</h3>
+        </a>
+
+        <a href="#course" class="menu-card">
+            <i class="fas fa-graduation-cap"></i>
+            <h3>Course</h3>
+        </a>
+
+        <a href="#aboutus" class="menu-card">
+            <i class="fas fa-users"></i>
+            <h3>About Us</h3>
+        </a>
+
+        <a href="#contact" class="menu-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Contact</h3>
+        </a>
+
+        <a href="#feedback" class="menu-card">
+            <i class="fas fa-comments"></i>
+            <h3>Feedback</h3>
+        </a>
+
+    </div>
+    
+</section>
+    
+    <!-- Footer Section -->
+    <footer>
+        <div class="copyright">
+            <p><i class="far fa-copyright"></i> 2026 MUHANGA TECHNICAL CENTER. All rights reserved.</p>
+        </div>
+        
+        <div class="location">
+            <p><i class="fas fa-map-marker-alt"></i> Location:southern province,muhanga district,gahogo vilage</p>
+        </div>
+        
+        <div class="social-media">
+            <ul>
+                <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const contactForm = document.getElementById("contact-form");
+        const formAlert = document.getElementById("form-alert");
+        const submitBtn = document.getElementById("submit-btn");
+
+        function showContactAlert(message, bgColor) {
+            if (!formAlert) return;
+            formAlert.style.display = "block";
+            formAlert.style.background = bgColor;
+            formAlert.style.color = "#fff";
+            formAlert.style.marginBottom = "15px";
+            formAlert.innerText = message;
+            setTimeout(() => {
+                formAlert.style.display = "none";
+            }, 3000);
+        }
+
+        if (!contactForm) return;
+
+        contactForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const subject = document.getElementById("subject").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !subject || !message) {
+                showContactAlert("Please fill in all fields before sending your message.", "#e74c3c");
+                return;
+            }
+
+            contactForm.reset();
+            showContactAlert("Message sent successfully!", "#2ecc71");
+
+            if (submitBtn) {
+                const btnText = submitBtn.querySelector("#btn-text");
+                if (btnText) btnText.innerText = "Send Message";
+            }
+        });
+    });
+</script>
+</html>
