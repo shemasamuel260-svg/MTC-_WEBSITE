@@ -2102,6 +2102,403 @@ footer .social-media ul li a:hover {
     outline-offset: 2px;
 }
 
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Small Mobile Devices (up to 480px) */
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 1rem;
+    }
+
+    .logo-section h1 {
+        font-size: 1.2rem;
+    }
+
+    .hero-section {
+        padding: 4rem 1rem;
+        min-height: 80vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .section-padding {
+        padding: 3rem 1rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .section-header p {
+        font-size: 0.95rem;
+    }
+
+    .service-grid,
+    .course-grid,
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .service-card,
+    .course-card,
+    .menu-card {
+        padding: 1.5rem;
+    }
+
+    .about-section .container {
+        padding: 0 1rem;
+    }
+
+    .trades {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .trade-card {
+        padding: 1.5rem;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .contact-info,
+    .contact-main {
+        width: 100%;
+    }
+
+    .feedback-form-wrapper {
+        padding: 2rem 1rem;
+    }
+
+    .feedbackGrid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .bank {
+        padding: 1rem;
+    }
+}
+
+/* Tablets (481px to 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    header {
+        padding: 1.25rem 2rem;
+    }
+
+    .logo-section h1 {
+        font-size: 1.4rem;
+    }
+
+    .hero-section {
+        padding: 5rem 2rem;
+        min-height: 85vh;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .section-padding {
+        padding: 4rem 2rem;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .section-header p {
+        font-size: 1rem;
+    }
+
+    .service-grid,
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .service-card,
+    .course-card,
+    .menu-card {
+        padding: 2rem;
+    }
+
+    .about-section .container {
+        padding: 0 2rem;
+    }
+
+    .trades {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .trade-card {
+        padding: 2rem;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .contact-info,
+    .contact-main {
+        width: 100%;
+    }
+
+    .feedback-form-wrapper {
+        padding: 3rem 2rem;
+    }
+
+    .feedbackGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .bank {
+        padding: 1.5rem;
+    }
+}
+
+/* Large Tablets and Small Desktops (769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    header {
+        padding: 1.5rem 3rem;
+    }
+
+    .logo-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-section {
+        padding: 6rem 3rem;
+        min-height: 90vh;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .section-padding {
+        padding: 5rem 3rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .section-header p {
+        font-size: 1.05rem;
+    }
+
+    .service-grid,
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+
+    .service-card,
+    .course-card,
+    .menu-card {
+        padding: 2.5rem;
+    }
+
+    .about-section .container {
+        padding: 0 3rem;
+    }
+
+    .trades {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+
+    .trade-card {
+        padding: 2.5rem;
+    }
+
+    .contact-container {
+        flex-direction: row;
+        gap: 3rem;
+    }
+
+    .contact-info {
+        flex: 1;
+    }
+
+    .contact-main {
+        flex: 2;
+    }
+
+    .feedback-form-wrapper {
+        padding: 4rem 3rem;
+    }
+
+    .feedbackGrid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+
+    .bank {
+        padding: 2rem;
+    }
+}
+
+/* Large Desktops (1025px and above) */
+@media (min-width: 1025px) {
+    header {
+        padding: 1.5rem 5%;
+    }
+
+    .logo-section h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-section {
+        padding: 6rem 5%;
+        min-height: 95vh;
+    }
+
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+
+    .hero-content p {
+        font-size: 1.3rem;
+    }
+
+    .section-padding {
+        padding: 6rem 5%;
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .section-header p {
+        font-size: 1.1rem;
+    }
+
+    .service-grid,
+    .course-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3rem;
+    }
+
+    .service-card,
+    .course-card,
+    .menu-card {
+        padding: 3rem;
+    }
+
+    .about-section .container {
+        padding: 0 5%;
+    }
+
+    .trades {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+
+    .trade-card {
+        padding: 3rem;
+    }
+
+    .contact-container {
+        flex-direction: row;
+        gap: 4rem;
+    }
+
+    .contact-info {
+        flex: 1;
+    }
+
+    .contact-main {
+        flex: 2;
+    }
+
+    .feedback-form-wrapper {
+        padding: 5rem 5%;
+    }
+
+    .feedbackGrid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+
+    .bank {
+        padding: 2.5rem;
+    }
+}
+
+/* Ultra-wide screens (1440px and above) */
+@media (min-width: 1440px) {
+    .hero-content h1 {
+        font-size: 4.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.4rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.8rem;
+    }
+
+    .section-header p {
+        font-size: 1.2rem;
+    }
+
+    .service-grid,
+    .course-grid,
+    .menu-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 3.5rem;
+    }
+
+    .trades {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3.5rem;
+    }
+
+    .feedbackGrid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3.5rem;
+    }
+}
+
+
 /* ================= PRINT STYLES ================= */
 @media print {
     header,
