@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const feedbackForm  = document.getElementById("feedback-form");
     const feedbackAlert = document.getElementById("feedback-alert");
     const feedbackList  = document.getElementById("feedback-list");
-    const listTitle     = document.getElementById("feedback-list-title");
+    const listTitle     = null; // No title element in the current HTML
 
     const avatarColors = [
         "#3498db", "#e74c3c", "#2ecc71", "#9b59b6",
@@ -81,19 +81,74 @@ document.addEventListener("DOMContentLoaded", function () {
     ];
     let colorIndex = 0;
 
-    function showFeedbackAlert(msg, color) {
-        if (!feedbackAlert) return;
-        feedbackAlert.style.display      = "block";
-        feedbackAlert.style.background   = color;
-        feedbackAlert.style.color        = "#fff";
-        feedbackAlert.style.padding      = "12px 16px";
-        feedbackAlert.style.borderRadius = "8px";
-        feedbackAlert.style.fontWeight   = "600";
-        feedbackAlert.innerText          = msg;
-        setTimeout(() => { feedbackAlert.style.display = "none"; }, 3000);
+    // ================= STAR RATING FUNCTIONALITY =================
+    const starIcons = document.querySelectorAll("#star-rating i");
+    const ratingInput = document.getElementById("fb-rating");
+    const ratingValue = document.getElementById("rating-value");
+
+    starIcons.forEach(star => {
+        star.addEventListener("click", () => {
+            const rating = parseInt(star.getAttribute("data-rating"));
+            ratingInput.value = rating;
+            ratingValue.textContent = `${rating}/5`;
+
+            starIcons.forEach((s, index) => {
+                if (index < rating) {
+                    s.style.color = "#f1c40f";
+                } else {
+                    s.style.color = "#ddd";
+                }
+            });
+        });
+
+        star.addEventListener("mouseover", () => {
+            const rating = parseInt(star.getAttribute("data-rating"));
+            starIcons.forEach((s, index) => {
+                if (index < rating) {
+                    s.style.color = "#ffd700";
+                } else {
+                    s.style.color = "#ddd";
+                }
+            });
+        });
+    });
+
+    document.getElementById("star-rating").addEventListener("mouseleave", () => {
+        const currentRating = parseInt(ratingInput.value);
+        starIcons.forEach((s, index) => {
+            if (index < currentRating) {
+                s.style.color = "#f1c40f";
+            } else {
+                s.style.color = "#ddd";
+            }
+        });
+    });
+
+    function generateStarHTML(rating) {
+        let starsHTML = '';
+        const fullStars = Math.floor(rating);
+        const hasHalf = rating % 1 !== 0;
+
+        for (let i = 0; i < fullStars; i++) {
+            starsHTML += '<i class="fas fa-star" style="color: #f1c40f;"></i>';
+        }
+
+        if (hasHalf) {
+            starsHTML += '<i class="fas fa-star-half-alt" style="color: #f1c40f;"></i>';
+            for (let i = fullStars + 1; i < 5; i++) {
+                starsHTML += '<i class="fas fa-star" style="color: #ddd;"></i>';
+            }
+        } else {
+            for (let i = fullStars; i < 5; i++) {
+                starsHTML += '<i class="fas fa-star" style="color: #ddd;"></i>';
+            }
+        }
+
+        return starsHTML;
     }
 
-    function addFeedbackCard(name, role, message) {
+
+    function addFeedbackCard(name, role, message, rating = 5) {
         if (listTitle) listTitle.style.display = "block";
 
         const initials = name.trim().charAt(0).toUpperCase() || "?";
@@ -101,8 +156,8 @@ document.addEventListener("DOMContentLoaded", function () {
         colorIndex++;
 
         const card = document.createElement("div");
-
-        // ✅ Same style as the existing testimonial cards
+        
+        // ✅ Same style as the existing template cards
         card.style.cssText = `
             background: #fff;
             padding: 40px 30px;
@@ -119,33 +174,25 @@ document.addEventListener("DOMContentLoaded", function () {
         card.onmouseout  = () => card.style.transform = "translateY(0)";
 
         card.innerHTML = `
-            <!-- Big quote icon top-right like original cards -->
             <i class="fas fa-quote-right" style="
                 position: absolute; top: 30px; right: 30px;
                 font-size: 3rem; color: #f1f5f9; opacity: 0.8; z-index: 0;
             "></i>
 
-            <!-- 5 gold stars -->
             <div style="
                 display: flex; gap: 5px; color: #f1c40f;
                 margin-bottom: 20px; font-size: 1.1rem;
                 position: relative; z-index: 1;
             ">
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
+                ${generateStarHTML(rating)}
             </div>
 
-            <!-- Italic feedback message -->
             <p style="
                 color: #555; font-size: 1.05rem; line-height: 1.7;
                 font-style: italic; margin-bottom: 25px;
                 position: relative; z-index: 1;
             ">"${message}"</p>
 
-            <!-- Avatar + name + role -->
             <div style="
                 display: flex; align-items: center; gap: 15px;
                 position: relative; z-index: 1;
@@ -178,6 +225,9 @@ document.addEventListener("DOMContentLoaded", function () {
             const name    = document.getElementById("fb-name").value.trim();
             const role    = document.getElementById("fb-role").value;
             const message = document.getElementById("fb-message").value.trim();
+            const rating  = parseInt(document.getElementById("fb-rating").value) || 5;
+            const submitBtn = feedbackForm.querySelector("button[type='submit']");
+            const btnText = submitBtn?.querySelector("#btn-text");
 
             if (!name) {
                 showFeedbackAlert("Please enter your name.", "#e74c3c");
@@ -188,10 +238,52 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
 
-            addFeedbackCard(name, role, message);
-            feedbackForm.reset();
-            showFeedbackAlert("Thank you! Your feedback has been submitted.", "#2ecc71");
+            // Show waiting state
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.style.opacity = "0.6";
+                submitBtn.style.cursor = "not-allowed";
+            }
+            if (btnText) {
+                btnText.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            }
+
+            // Simulate submission delay (replace with actual API call if needed)
+            setTimeout(() => {
+                // Add the feedback card with rating
+                addFeedbackCard(name, role, message, rating);
+                feedbackForm.reset();
+                
+                // Reset star rating display
+                starIcons.forEach(s => s.style.color = "#ddd");
+                document.getElementById("rating-value").textContent = "0/5";
+                document.getElementById("fb-rating").value = "5";
+
+                showFeedbackAlert("Thank you! Your feedback has been submitted.", "#2ecc71");
+
+                // Reset button state
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = "1";
+                    submitBtn.style.cursor = "pointer";
+                }
+                if (btnText) {
+                    btnText.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Feedback';
+                }
+            }, 1500);
         });
+    }
+
+    function showFeedbackAlert(msg, color) {
+        if (!feedbackAlert) return;
+        feedbackAlert.style.display      = "block";
+        feedbackAlert.style.background   = color;
+        feedbackAlert.style.color        = "#fff";
+        feedbackAlert.style.padding      = "12px 16px";
+        feedbackAlert.style.borderRadius = "8px";
+        feedbackAlert.style.fontWeight   = "600";
+        feedbackAlert.innerText          = msg;
+        setTimeout(() => { feedbackAlert.style.display = "none"; }, 3000);
     }
 
     // Add the slide-in animation to the page
